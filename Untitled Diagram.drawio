@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="siaEkohsJw0xMeI1O7AC">
+    <mxGraphModel dx="1426" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8R-p9301uUs72UQeu-nT-1" value="Client" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="180" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-7" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="355" y="180" width="140" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-4" value="Server" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="8R-p9301uUs72UQeu-nT-7" vertex="1">
+          <mxGeometry width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-5" value="Server" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="8R-p9301uUs72UQeu-nT-7" vertex="1">
+          <mxGeometry x="20" y="30" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-6" value="Server" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="8R-p9301uUs72UQeu-nT-7" vertex="1">
+          <mxGeometry x="60" y="50" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-9" value="API Gateway" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="210" y="120" width="60" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-10" value="Master" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+          <mxGeometry x="690" y="180" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-11" value="Slave" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+          <mxGeometry x="690" y="320" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.04;entryY=0.407;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8R-p9301uUs72UQeu-nT-1" target="8R-p9301uUs72UQeu-nT-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="370" as="sourcePoint" />
+            <mxPoint x="330" y="320" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-13" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.013;exitY=0.432;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="8R-p9301uUs72UQeu-nT-9" target="8R-p9301uUs72UQeu-nT-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="370" as="sourcePoint" />
+            <mxPoint x="350" y="224" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.028;exitY=0.4;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="8R-p9301uUs72UQeu-nT-6" target="8R-p9301uUs72UQeu-nT-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="495" y="253" as="sourcePoint" />
+            <mxPoint x="579" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-16" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=27.5;entryPerimeter=0;" parent="1" source="8R-p9301uUs72UQeu-nT-6" target="8R-p9301uUs72UQeu-nT-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="293" as="sourcePoint" />
+            <mxPoint x="664" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-26" value="URL DATABASE" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="520" width="140" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-27" value="ID&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="8R-p9301uUs72UQeu-nT-26" vertex="1">
+          <mxGeometry y="30" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-28" value="origin URL&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="8R-p9301uUs72UQeu-nT-26" vertex="1">
+          <mxGeometry y="60" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-29" value="shortenedURL" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="8R-p9301uUs72UQeu-nT-26" vertex="1">
+          <mxGeometry y="90" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-31" value="URL Cache" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="8R-p9301uUs72UQeu-nT-6" target="8R-p9301uUs72UQeu-nT-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8R-p9301uUs72UQeu-nT-35" value="user shortenes a URL&lt;div&gt;POST/ shortenURL/{originURL}&lt;/div&gt;&lt;div&gt;Calculate shortened URL&lt;/div&gt;&lt;div&gt;Insert into DB&lt;/div&gt;&lt;div&gt;Return the shortened URL to user&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;User Queries a Shortneed URL&lt;/div&gt;&lt;div&gt;check in cache&lt;/div&gt;&lt;div&gt;if not in cache, query dB and redirect to the original URL.&lt;/div&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="680" width="290" height="160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
